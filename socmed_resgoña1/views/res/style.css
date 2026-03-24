@@ -1,0 +1,235 @@
+
+body{
+    background:#201710;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Calibri';
+    min-height: 100vh;
+}
+.registration_form{
+    background-color: lightgrey;
+    width: 30%;
+    margin: 1em auto;
+    padding: 1.5em; 
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px 0px black;
+}
+input{
+    width: 96%;
+    margin: .5em auto;
+    margin-top: .1em;
+    padding: .5em .2em;
+    border: .1em solid #33885577;
+    border-radius: 5px;
+    outline-color: gray;
+}
+label{
+    color: #118844;
+    font-size: .8em;
+}
+input[type='submit']{
+    width: 99%;
+    background-color: #553c2a;
+    color: #ddadaf;
+    border: none;
+    padding: .7em 0em;
+}
+input[type='submit']:hover{
+    background-color: #7c373d;
+}
+.navbar{
+    background: #a37351;
+    margin: 0px;
+    box-shadow: 2px 2px 5px 0px black;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 10px;
+    max-height: 52px;
+}
+.right-list{
+    text-align: right;
+    width: 25%;
+}
+.right-list li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;
+    color: #471d1f;
+}
+.right-list li:hover{
+    background-color: #e8c9ca;
+    
+}
+a{
+    text-decoration: none;
+    color: #116622;
+    font-weight: bold;
+}
+.title{
+    text-align: center;
+    color: #5577ff;
+    padding: 1em;
+    font-size: 20px;
+    font-weight: bold;
+    border-bottom: .5px solid;
+}
+.alert{
+    color: #ff5555;
+    text-align: center;
+    font-size: .8em;
+    font-weight: bold;
+}
+.left-list{
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0px;
+    width: 87%;
+}
+.left-list li{
+   list-style-type: none;
+   display: inline-block;
+   color: #471d1f;
+}
+.left-list li:hover{
+    background-color: #e8c9ca;
+}
+.logo{
+    background-image: url('bea.png');
+    background-size: 30px 30px;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 30px;
+    width: 30px;
+    margin:0px;
+    margin-right: 10px;
+}
+.container{
+    background-color: #b48768;
+    width: 80%;
+    min-height:40vh;
+    margin: auto;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-top: 5vh;
+}
+.banner{
+    background-image: url('fc.jpg');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    position: relative;
+    height: 20vh;
+    width: 100%;
+    color: #dceff5;
+    
+}
+.profile_pic{
+    background-image: url('pcat.jpg');
+    background-size: cover;
+    position: relative;
+    z-index: 200;
+    width: 20vh;
+    height: 20vh;
+    background-color: #ffffff;
+    border-radius: 100px;
+    left: 10vh;
+    top: 5vh;
+    box-shadow: 1px 1px 5px 0px #005500f3;
+}
+.container h2{
+    margin: 0px 0px;
+    position: relative;
+    top: 15vh;
+    left: 32vh;
+    font-size: 2em;
+}
+.post-container{
+    width: 75%;
+    margin: auto;
+    margin-top: 10vh;
+    padding: 5vh;
+    align-items: center;
+    justify-content: center;
+}
+#post_area{
+    width: 100%;
+    resize: none;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding: 15px 15px;
+    height: 5em;
+}
+.post{
+    padding: 1em;
+    margin: 1em;
+    border-radius: 15px;
+    width: 94%;
+    background-color: #b48768;
+    color: #471d1f;
+}
+.post-pic{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-image: url('pcat.jpg');
+    background-size: cover;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-right: 2vh;
+}
+.name{
+    font-weight: bold;
+}
+.top{
+    display: flex;
+    flex-direction: row;
+}
+.post-text{
+    padding: 5px 5px;
+}
+.user-posts{
+    background: rgb(0,0,0,0);
+    width: 80%;
+    min-height:40vh;
+    margin: auto;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-top: 5vh;
+}
+.action-btn{
+    border-top: 1px solid;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.btns{
+    margin: 10px 20px;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0);
+    min-width: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+}
+.btns:hover{
+    background-color: #7d7d7d;
+}
+.btn-icon{
+    margin-right: 5px;
+}
+.post-text{
+    font-size: larger;
+    margin: 2vh 0;
+}
+.pfp{
+    border-radius: 50%;
+}

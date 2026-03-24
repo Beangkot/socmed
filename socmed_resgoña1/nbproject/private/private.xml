@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/db/dbconnect.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/models/add_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/models/load_profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/models/load_user_posts.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/models/login_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/models/logout_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/models/register_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/views/footer.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/views/header.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/index.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/views/res/style.css</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/views/res/bea.png</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/views/res/comment.png</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/views/res/instagram.png</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/views/res/like.png</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/views/res/wall.jpg</file>
+            <file>file:/C:/xampp/htdocs/socmed_resgoña1/views/res/cat%20back.jpg</file>
+        </group>
+    </open-files>
+</project-private>
